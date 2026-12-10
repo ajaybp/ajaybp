@@ -4,7 +4,7 @@ Fintech founder, now building vertical AI products through **opyn**, an AI ventu
 
 **What I'm working on**
 
-- **DeputyBots**: parent company for our healthcare AI products: Medicly (AI operating layer for fertility and specialist clinics), MediBots, fertility.ai, ivf.ai and more
+- **Medicly**: AI operating layer for fertility and specialist clinics, part of [DeputyBots](https://github.com/DeputyBots)
 - **ind.ai**: agent platform built on India's digital public infrastructure (Aadhaar, UPI, ABDM)
 - **Luumi**: childcare coordination for UK families
 - **opyn**: the venture studio and shared infrastructure behind these products
